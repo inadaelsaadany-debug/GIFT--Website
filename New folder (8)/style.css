@@ -1,0 +1,76 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    background-color: brown;
+}
+.links{
+    display: flex;
+    gap: 45px;
+    list-style: none;    
+}
+.logo{
+    color: white;
+}
+.links li a{
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+}
+.first-section{
+    display: flex;
+    margin-top: 20px;
+    justify-content: space-between;
+}
+.card-left-section{
+    width: 600px;
+    height: 300px;
+    
+    text-align: center;
+}
+.card-left-section img{
+    width: 600px;
+    height: 300px;
+}
+.card-left-section button{
+    font-size: 20px;
+     padding-inline: 30px;
+    padding-block: 10px;
+    background-color: brown;
+    color: white;
+}
+.card-right-section{
+    width: 900px;
+    height: 300px;
+    text-align: center;
+}
+.card-right-section img{
+    width: 900px;
+    height: 300px;
+}
+.card-right-section button{
+    padding-inline: 250px;
+    font-size: 20px;
+    background-color: brown;
+    color: white;
+}
+.cards{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 200px;
+}
+.card1{
+    width: 450px;
+    height: 100px;
+    text-align: center;
+}
+.card1 button{
+    padding-inline: 20px;
+    padding-block: 10px;
+    background-color: brown;
+    color: white;
+    font-size: 15px;
+    border-radius: 50px;
+}
+
+
+   
